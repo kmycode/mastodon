@@ -1513,7 +1513,6 @@
   "status.edited": "Last edited {date}",
   "status.edited_badge": "Edited",
   "status.edited_hint": "Show version history",
-  "status.edited_x_times": "Edited {count, plural, one {{count} time} other {{count} times}}",
   "status.embed": "Get embed code",
   "status.emoji_reaction": "Emoji reaction",
   "status.emoji_reactions_count": "{count, plural, one {{counter} like} other {{counter} reactions}}",

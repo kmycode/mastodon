@@ -183,7 +183,8 @@ class ActivityPub::Activity
 
   def requested_through_relay?
     @options[:relayed_through_actor] &&
-      (Relay.find_by(inbox_url: @options[:relayed_through_actor].inbox_url)&.enabled? || FriendDomain.free_receivings.exists?(inbox_url: @options[:relayed_through_actor].inbox_url))
+      (Relay.may_forward_to_mastodon.find_by(account: @options[:relayed_through_actor])&.enabled? ||
+       FriendDomain.free_receivings.exists?(inbox_url: @options[:relayed_through_actor].inbox_url))
   end
 
   def reject_payload!

@@ -32,7 +32,7 @@ RSpec.describe Admin::ServerCheck::SidekiqProcessRunner do
       it { is_expected.to be_pending }
 
       it 'sets the missing queues as extra data' do
-        expect(result.data).to include(missing_queues: %w(scheduler ingress fasp))
+        expect(result.data).to include(missing_queues: %w(scheduler ingress fasp perishable))
       end
     end
   end

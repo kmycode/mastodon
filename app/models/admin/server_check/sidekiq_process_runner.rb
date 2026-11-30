@@ -10,6 +10,7 @@ class Admin::ServerCheck::SidekiqProcessRunner
     pull
     scheduler
     ingress
+    perishable
     fasp
   ).freeze
 
