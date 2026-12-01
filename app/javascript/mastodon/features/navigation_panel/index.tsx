@@ -9,9 +9,11 @@ import {
   ShieldStarIcon,
   GlobeIcon,
   CompassIcon,
+  MagnifyingGlassIcon,
 } from '@phosphor-icons/react';
 
 import { Callout } from '@/mastodon/components/callout/redesign';
+import { FOCUS_TARGET } from '@/mastodon/components/navigation_focus_target';
 import { useScrollSensor } from '@/mastodon/hooks/useScrollSensor';
 import { useIdentity } from '@/mastodon/identity_context';
 import {
@@ -62,16 +64,24 @@ interface NavigationPanelProps {
   multiColumn?: boolean;
   collapsed?: boolean;
   onToggleCollapsed?: () => void;
+  shouldFocusToggleButtonRef?: React.RefObject<boolean>;
 }
 
 export const NavigationPanel: React.FC<NavigationPanelProps> = (props) => {
-  const { mode = 'static', multiColumn, collapsed, onToggleCollapsed } = props;
+  const {
+    mode = 'static',
+    multiColumn,
+    collapsed,
+    onToggleCollapsed,
+    shouldFocusToggleButtonRef,
+  } = props;
 
   if (mode === 'static' && collapsed) {
     return (
       <CollapsedNavigationPanel
         multiColumn={multiColumn}
         onToggleCollapsed={onToggleCollapsed}
+        shouldFocusToggleButtonRef={shouldFocusToggleButtonRef}
       />
     );
   } else {
@@ -84,6 +94,7 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
   mode = 'static',
   multiColumn,
   onToggleCollapsed,
+  shouldFocusToggleButtonRef,
 }) => {
   const intl = useIntl();
   const { signedIn, permissions } = useIdentity();
@@ -107,11 +118,11 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
       placement: 'bottom',
     });
 
-  const explore = trendsEnabled && (
+  const explore = trendsEnabled ? (
     <NavigationLink to='/explore' icon={CompassIcon}>
       <FormattedMessage id='tabs_bar.explore' defaultMessage='Explore' />
     </NavigationLink>
-  );
+  ) : null;
 
   const publicFeedsLink = usePublicFeedsLink();
   const publicFeeds = publicFeedsLink && (
@@ -137,6 +148,7 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
         siteName={siteName}
         isStuck={!isScrolledToTop}
         onToggleCollapsed={onToggleCollapsed}
+        shouldFocusToggleButtonRef={shouldFocusToggleButtonRef}
         mode={mode}
       />
       {signedIn && (
@@ -300,7 +312,21 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
                 defaultMessage='About'
               />
             </NavigationLink>
-            {explore}
+            {explore ?? (
+              <NavigationLink
+                to={{
+                  pathname: '/search',
+                  state: { focusTarget: FOCUS_TARGET.SEARCH },
+                }}
+                icon={MagnifyingGlassIcon}
+                onClick={handleSearchLinkClick}
+              >
+                <FormattedMessage
+                  id='tabs_bar.search'
+                  defaultMessage='Search'
+                />
+              </NavigationLink>
+            )}
             {publicFeeds}
           </ul>
           <div className={classes.loggedOutContent}>
