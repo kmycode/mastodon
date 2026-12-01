@@ -214,7 +214,9 @@ RSpec.describe 'Auth Registrations' do
 
     context 'when max user count is set' do
       subject do
-        post :create, params: { user: { account_attributes: { username: 'test' }, email: 'test@example.com', password: '12345678', password_confirmation: '12345678', agreement: 'true' } }
+        post user_registration_path,
+             params: { user: { account_attributes: { username: 'test' }, email: 'test@example.com', password: '12345678', password_confirmation: '12345678', agreement: 'true' } },
+             headers: { 'Accept-Language' => accept_language }
       end
 
       let(:users_max) { 3 }
@@ -224,7 +226,6 @@ RSpec.describe 'Auth Registrations' do
         Fabricate(:user)
         Setting.registrations_mode = 'open'
         Setting.registrations_limit = users_max
-        request.headers['Accept-Language'] = accept_language
       end
 
       it 'redirects to setup' do
@@ -250,7 +251,9 @@ RSpec.describe 'Auth Registrations' do
 
         context 'with invite' do
           subject do
-            post :create, params: { user: { account_attributes: { username: 'test' }, email: 'test@example.com', password: '12345678', password_confirmation: '12345678', invite_code: invite.code, agreement: 'true' } }
+            post user_registration_path,
+                 params: { user: { account_attributes: { username: 'test' }, email: 'test@example.com', password: '12345678', password_confirmation: '12345678', agreement: 'true' } },
+                 headers: { 'Accept-Language' => accept_language }
           end
 
           let(:invite) { Fabricate(:invite) }
@@ -267,7 +270,9 @@ RSpec.describe 'Auth Registrations' do
 
     context 'when max user count per day is set' do
       subject do
-        post :create, params: { user: { account_attributes: { username: 'test' }, email: 'test@example.com', password: '12345678', password_confirmation: '12345678', agreement: 'true' } }
+        post user_registration_path,
+             params: { user: { account_attributes: { username: 'test' }, email: 'test@example.com', password: '12345678', password_confirmation: '12345678', agreement: 'true' } },
+             headers: { 'Accept-Language' => accept_language }
       end
 
       let(:users_max) { 2 }
@@ -278,7 +283,6 @@ RSpec.describe 'Auth Registrations' do
         Fabricate(:user, created_at: created_at) if precreate_users
         Setting.registrations_mode = 'open'
         Setting.registrations_limit_per_day = users_max
-        request.headers['Accept-Language'] = accept_language
       end
 
       it 'creates user' do
@@ -315,13 +319,17 @@ RSpec.describe 'Auth Registrations' do
       end
 
       def create_other_user
-        post :create, params: { user: { account_attributes: { username: 'ohagi' }, email: 'test@ohagi.com', password: 'ohagi_must_be_tsubuan', password_confirmation: 'ohagi_must_be_tsubuan', agreement: 'true' } }
+        post user_registration_path,
+             params: { user: { account_attributes: { username: 'test' }, email: 'test@example.com', password: '12345678', password_confirmation: '12345678', agreement: 'true' } },
+             headers: { 'Accept-Language' => accept_language }
       end
     end
 
     context 'when registration rejection username pattern is set' do
       subject do
-        post :create, params: { user: { account_attributes: { username: 'test' }, email: 'test@example.com', password: '12345678', password_confirmation: '12345678', agreement: 'true' } }
+        post user_registration_path,
+             params: { user: { account_attributes: { username: 'test' }, email: 'test@example.com', password: '12345678', password_confirmation: '12345678', agreement: 'true' } },
+             headers: { 'Accept-Language' => accept_language }
       end
 
       it 'creates user without patterns set' do
@@ -363,7 +371,9 @@ RSpec.describe 'Auth Registrations' do
 
     context 'when registration rejection email pattern is set' do
       subject do
-        post :create, params: { user: { account_attributes: { username: 'test' }, email: 'test@example.com', password: '12345678', password_confirmation: '12345678', agreement: 'true' } }
+        post user_registration_path,
+             params: { user: { account_attributes: { username: 'test' }, email: 'test@example.com', password: '12345678', password_confirmation: '12345678', agreement: 'true' } },
+             headers: { 'Accept-Language' => accept_language }
       end
 
       it 'creates user without pattern matches' do
@@ -399,7 +409,9 @@ RSpec.describe 'Auth Registrations' do
 
     context 'when registration time range is set' do
       subject do
-        post :create, params: { user: { account_attributes: { username: 'test' }, email: 'test@example.com', password: '12345678', password_confirmation: '12345678', agreement: 'true' } }
+        post user_registration_path,
+             params: { user: { account_attributes: { username: 'test' }, email: 'test@example.com', password: '12345678', password_confirmation: '12345678', agreement: 'true' } },
+             headers: { 'Accept-Language' => accept_language }
       end
 
       shared_examples 'registration with time' do |header, start_hour_val, end_hour_val, secondary_start_hour_val, secondary_end_hour_val, result|
@@ -415,7 +427,6 @@ RSpec.describe 'Auth Registrations' do
             Setting.registrations_end_hour = end_hour
             Setting.registrations_secondary_start_hour = secondary_start_hour
             Setting.registrations_secondary_end_hour = secondary_end_hour
-            request.headers['Accept-Language'] = accept_language
 
             current = Time.now.utc
             today = current.beginning_of_day
