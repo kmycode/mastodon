@@ -252,7 +252,7 @@ RSpec.describe 'Auth Registrations' do
         context 'with invite' do
           subject do
             post user_registration_path,
-                 params: { user: { account_attributes: { username: 'test' }, email: 'test@example.com', password: '12345678', password_confirmation: '12345678', agreement: 'true' } },
+                 params: { user: { account_attributes: { username: 'test' }, email: 'test@example.com', password: '12345678', password_confirmation: '12345678', agreement: 'true', invite_code: invite.code } },
                  headers: { 'Accept-Language' => accept_language }
           end
 
@@ -319,9 +319,7 @@ RSpec.describe 'Auth Registrations' do
       end
 
       def create_other_user
-        post user_registration_path,
-             params: { user: { account_attributes: { username: 'test' }, email: 'test@example.com', password: '12345678', password_confirmation: '12345678', agreement: 'true' } },
-             headers: { 'Accept-Language' => accept_language }
+        Fabricate(:user)
       end
     end
 

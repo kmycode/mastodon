@@ -3019,7 +3019,7 @@ RSpec.describe ActivityPub::Activity::Create do
     context 'when the post is from relay' do
       subject { described_class.new(json, sender, delivery: true, relayed_through_actor: sender) }
 
-      before { Fabricate(:relay, inbox_url: sender.inbox_url, state: :accepted) }
+      before { Fabricate(:relay, account: sender, state: :accepted) }
 
       let(:object_json) do
         build_object(
