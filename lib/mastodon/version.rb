@@ -17,8 +17,8 @@ module Mastodon
     end
 
     def kmyblue_flag
-      # 'lts'
-      'dev'
+      'lts'
+      # 'dev'
       # nil
     end
 
@@ -35,7 +35,7 @@ module Mastodon
     end
 
     def default_prerelease
-      'rc.2'
+      ''
     end
 
     def prerelease
