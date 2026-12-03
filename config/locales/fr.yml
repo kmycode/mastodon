@@ -867,7 +867,7 @@ fr:
       tabs:
         logs: Journaux
         subscriptions: Abonnements
-        suggestions: Suggestions 
+        suggestions: Suggestions
       title: Abonnements de modération
       type: Type
       types:
@@ -1117,7 +1117,7 @@ fr:
         ignored:
           title: Ignorées
         suggestion:
-          title: Suggestions 
+          title: Suggestions
         unprocessed:
           title: Non traitées
         warning:
@@ -1285,7 +1285,7 @@ fr:
         values:
           about: Page À propos
           local_feed: Flux local en direct
-          overview: Aperçu 
+          overview: Aperçu
           trends: Tendances
       registrations:
         moderation_recommandation: Veuillez vous assurer d'avoir une équipe de modération adéquate et réactive avant d'ouvrir les inscriptions à tout le monde !
