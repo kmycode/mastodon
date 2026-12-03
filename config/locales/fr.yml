@@ -41,7 +41,7 @@ fr:
       already_suspended: Ce compte est déjà suspendu.
       notification_title: Notification et message à l'utilisateur·rice
       text_box_title: Conséquences de cette action
-      title: 'Effectuer une action de modération sur @%{acct} :'
+      title: 'Effectuer une action de modération sur @%{acct} :'
       types:
         delete: Supprimer les messages
         disable: Désactiver le compte
@@ -58,7 +58,7 @@ fr:
       add_email_domain_block: Bloquer le domaine de messagerie
       approve: Approuver
       approved_msg: La demande d’inscription de %{username} a été approuvée avec succès
-      are_you_sure: Voulez-vous vraiment faire ça ?
+      are_you_sure: Voulez-vous vraiment faire ça ?
       avatar: Avatar
       by_domain: Domaine
       change_email:
@@ -240,6 +240,7 @@ fr:
         destroy_account: Supprimer les données de compte
         destroy_announcement: Supprimer une annonce
         destroy_canonical_email_block: Supprimer un blocage de courriel
+        destroy_collection: Supprimer la collection
         destroy_custom_emoji: Supprimer un émoji personnalisé
         destroy_domain_allow: Supprimer un domaine autorisé
         destroy_domain_block: Supprimer un blocage de domaine
@@ -254,9 +255,11 @@ fr:
         disable_2fa_user: Désactiver l’authentification à deux facteurs
         disable_custom_emoji: Désactiver les émojis personnalisés
         disable_relay: Désactiver le relais
+        disable_sign_in_token_user: Désactiver l'authentification via jeton par courriel
         disable_user: Désactiver le compte
         enable_custom_emoji: Activer les émojis personnalisées
         enable_relay: Activer le relais
+        enable_sign_in_token_user: Activer l'authentification via jeton par courriel
         enable_user: Activer le compte
         memorialize_account: Ériger en mémorial
         promote_user: Promouvoir le compte
@@ -264,6 +267,7 @@ fr:
         reject_appeal: Rejeter l'appel
         reject_user: Rejeter le compte
         remove_avatar_user: Supprimer l’avatar
+        remove_header_user: Supprimer la photo de couverture
         reopen_report: Rouvrir le signalement
         resend_user: Renvoyer le courriel de confirmation
         reset_password_user: Réinitialiser le mot de passe
@@ -273,10 +277,11 @@ fr:
         suspend_account: Suspendre le compte
         unassigned_report: Ne plus assigner le signalement
         unblock_email_account: Débloquer l’adresse de courriel
-        unsensitive_account: Ne pas marquer les médias de votre compte comme sensibles
+        unsensitive_account: Ne plus marquer le compte comme sensible
         unsilence_account: Annuler la limitation du compte
         unsuspend_account: Annuler la suspension du compte
         update_announcement: Modifier l’annonce
+        update_collection: Modifier la collection
         update_custom_emoji: Mettre à jour les émojis personnalisés
         update_domain_block: Mettre à jour le blocage de domaine
         update_ip_block: Mettre à jour la règle IP
@@ -324,10 +329,12 @@ fr:
         destroy_username_block_html: "%{name} a supprimé une règle pour les noms d'utilisateurs contenant %{target}"
         disable_2fa_user_html: "%{name} a désactivé l'authentification à deux facteurs pour l'utilisateur·rice %{target}"
         disable_custom_emoji_html: "%{name} a désactivé l'émoji %{target}"
-        disable_relay_html: "%{name} a désactivé le relais %{target}"
+        disable_relay_html: "%{name} a désactivé le relai %{target}"
+        disable_sign_in_token_user_html: "%{name} a désactivé l'authentification via jeton par courriel pour %{target}"
         disable_user_html: "%{name} a désactivé la connexion de l'utilisateur·rice %{target}"
         enable_custom_emoji_html: "%{name} a activé l'émoji %{target}"
         enable_relay_html: "%{name} a activé le relais %{target}"
+        enable_sign_in_token_user_html: "%{name} a activé l'authentification via jeton par courriel pour %{target}"
         enable_user_html: "%{name} a activé la connexion de l'utilisateur·rice %{target}"
         listable_tag_html: peut être suggéré
         memorialize_account_html: "%{name} a converti le compte de %{target} en un mémorial"
@@ -339,6 +346,7 @@ fr:
         reject_appeal_html: "%{name} a rejeté l'appel de la décision de modération émis par %{target}"
         reject_user_html: "%{name} a rejeté l’inscription de %{target}"
         remove_avatar_user_html: "%{name} a supprimé l'avatar de %{target}"
+        remove_header_user_html: "%{name} a supprimé la photo de couverture de %{target}"
         reopen_report_html: "%{name} a rouvert le signalement %{target}"
         resend_user_html: "%{name} a renvoyé le courriel de confirmation pour %{target}"
         reset_password_user_html: "%{name} a réinitialisé le mot de passe de l'utilisateur·rice %{target}"
@@ -359,7 +367,7 @@ fr:
         update_ip_block_html: "%{name} a modifié la règle pour l'IP %{target}"
         update_report_html: "%{name} a mis à jour le rapport de signalement %{target}"
         update_status_html: "%{name} a mis à jour le message de %{target}"
-        update_tag_html: "%{name} a modifié les paramètres de %{target} pour : "
+        update_tag_html: "%{name} a modifié les paramètres de %{target} pour : "
         update_user_role_html: "%{name} a changé le rôle %{target}"
         update_username_block_html: "%{name} a mis à jour une règle pour les noms d'utilisateurs contenant %{target}"
         usable_tag_html: peut être utilisé ;
@@ -570,7 +578,7 @@ fr:
         last_email: Dernier courriel
         lead: Les comptes ayant activé la fonctionnalité et qui ont des abonné·e·s apparaîtront ci-dessous.
         show:
-          confirm_disable_feature: Désactiver les courriels d'information pour %{name} ? Les notifications par courriel ne seront plus envoyées pour ce compte. L'utilisateur·rice pourra toujours réactiver la fonctionnalité dans les paramètres de son compte. Pour supprimer définitivement l'accès à cette fonction, modifiez les permissions du compte dans Rôles.
+          confirm_disable_feature: Désactiver les courriels d'information pour %{name} ? Les notifications par courriel ne seront plus envoyées pour ce compte. L'utilisateur·rice pourra toujours réactiver la fonctionnalité dans les paramètres de son compte. Pour supprimer définitivement l'accès à cette fonction, modifiez les permissions du compte dans Rôles.
           confirm_remove_subscriber: "%{email} ne recevra plus de courriels de %{name}. Cette action ne peut pas être annulée."
           consent: Les abonné·e·s ont uniquement consenti à recevoir des messages par courriels. N'utilisez pas cette liste à d'autres fins.
           date: Date d'inscription
@@ -806,7 +814,7 @@ fr:
       title: Règles IP
     moderation_subscriptions:
       add_new: Ajouter un abonnement
-      advisory_action: 'Action : %{action}'
+      advisory_action: 'Action : %{action}'
       advisory_actions:
         accept: autoriser
         limit: masquer
@@ -859,7 +867,7 @@ fr:
       tabs:
         logs: Journaux
         subscriptions: Abonnements
-        suggestions: Suggestions 
+        suggestions: Suggestions
       title: Abonnements de modération
       type: Type
       types:
@@ -1109,7 +1117,7 @@ fr:
         ignored:
           title: Ignorées
         suggestion:
-          title: Suggestions 
+          title: Suggestions
         unprocessed:
           title: Non traitées
         warning:
@@ -1277,7 +1285,7 @@ fr:
         values:
           about: Page À propos
           local_feed: Flux local en direct
-          overview: Aperçu 
+          overview: Aperçu
           trends: Tendances
       registrations:
         moderation_recommandation: Veuillez vous assurer d'avoir une équipe de modération adéquate et réactive avant d'ouvrir les inscriptions à tout le monde !
@@ -1294,7 +1302,7 @@ fr:
         authorized_fetch_hint: Choisir quand les serveurs distants doivent s'authentifier pour récupérer du contenu depuis ce serveur.
         authorized_fetch_hints:
           actors: Demander une authentification pour les profils permet de suivre les serveurs ayant découvert chacun de vos comptes locaux, ce qui peut réduire considérablement le nombre de requêtes inutiles émisses lors de la suppression d'un compte. Cette option diminue quelque peu les performances pour traiter les requêtes de profils en raison de ce suivi et de l'impossibilité du proxy inverse de mettre en cache les réponses. Il peut également y avoir des problèmes de compatibilité avec certains services fédérés.
-          all: En plus des avantages et inconvénients de l'obligation d'authentification pour les profils, demander une authentification inconditionnelle aux serveurs fédérés permet une application plus stricte des blocages aussi bien au niveau des utilisateur·rice·s qu'au niveau des serveurs, mais cela empêche également la mise en cache de la plupart des requêtes. Cela réduit également la portée de vos réponses, car le transfert de réponse (« reply forwarding ») sera désactivé.
+          all: En plus des avantages et inconvénients de l'obligation d'authentification pour les profils, demander une authentification inconditionnelle aux serveurs fédérés permet une application plus stricte des blocages aussi bien au niveau des utilisateur·rice·s qu'au niveau des serveurs, mais cela empêche également la mise en cache de la plupart des requêtes. Cela réduit également la portée de vos réponses, car le transfert de réponse (« reply forwarding ») sera désactivé.
           none: Demander une authentification uniquement lorsque cela est strictement nécessaire permet à votre proxy inverse de mettre en cache plus de requêtes. Cette option pourra être supprimée dans le futur. À n'utiliser qu'en cas de problèmes avec les autres options.
         authorized_fetch_modes:
           actors: Pour les profils et le contenu privé
@@ -1308,7 +1316,7 @@ fr:
       destroyed_msg: Téléversement sur le site supprimé avec succès !
     skip_to_content: Accéder au contenu
     software_updates:
-      critical_update: Critique — veuillez mettre à jour au plus vite
+      critical_update: Critique — veuillez mettre à jour au plus vite
       description: Il est recommandé de maintenir votre installation de Mastodon à jour afin de bénéficier des derniers correctifs et fonctionnalités. Par ailleurs, il est parfois critique de mettre à jour Mastodon rapidement de manière à éviter les incidents relatifs à la sécurité. Pour ces raisons, Mastodon examine la disponibilté des mises à jour toutes les 30 minutes, et vous en avisera en fonction de vos préférences de notification par courriel.
       documentation_link: En savoir plus
       nearing_eol: La branche que vous utilisez actuellement ne sera plus supportée à partir du %{date}, veuillez envisager la mise à jour.
@@ -1579,11 +1587,11 @@ fr:
       next_steps: Vous pouvez approuver l'appel pour annuler la décision de modération, ou l'ignorer.
       subject: "%{username} fait appel d'une décision de modération sur %{instance}"
     new_critical_software_updates:
-      body: Des nouvelles mises à jour critiques de Mastodon ont été publiées, vous avez sans doute envie de les appliquer dès que possible !
-      subject: Des mises à jour critiques de Mastodon sont disponibles pour %{instance} !
+      body: Des nouvelles mises à jour critiques de Mastodon ont été publiées, vous avez sans doute envie de les appliquer dès que possible !
+      subject: Des mises à jour critiques de Mastodon sont disponibles pour %{instance} !
     new_moderation_suggestions:
       body: Les listes de modération auxquelles votre serveur est abonné ont publié de nouvelles suggestions.
-      subject: Nouvelles suggestions de modération disponible sur %{instance} !
+      subject: Nouvelles suggestions de modération disponible sur %{instance} !
     new_pending_account:
       body: Les détails du nouveau compte se trouvent ci-dessous. Vous pouvez approuver ou rejeter cette demande.
       subject: Nouveau compte à examiner sur %{instance} (%{username})
@@ -1596,7 +1604,7 @@ fr:
       subject: Nouveau signalement sur %{instance} (#%{id})
     new_software_updates:
       body: De nouvelles mises à jour de Mastodon ont été publiées, vous avez sans doute envie de les appliquer !
-      subject: Nouvelles mises à jour disponibles pour %{instance} !
+      subject: Nouvelles mises à jour disponibles pour %{instance} !
     new_trends:
       body: 'Les éléments suivants doivent être approuvés avant de pouvoir être affichés publiquement :'
       new_trending_links:
@@ -1642,7 +1650,7 @@ fr:
     apply_for_account: Demander un compte
     captcha_confirmation:
       help_html: Si vous avez des problèmes pour résoudre le CAPTCHA, vous pouvez nous contacter via %{email} et nous pourrons vous aider.
-      hint_html: Encore une chose ! Nous avons besoin de confirmer que vous êtes un être humain (c'est pour que nous puissions empêcher les messages indésirables !). Résolvez le CAPTCHA ci-dessous et cliquez sur « Continuer ».
+      hint_html: Encore une chose ! Nous avons besoin de confirmer que vous êtes un être humain (c'est pour que nous puissions empêcher les messages indésirables !). Résolvez le CAPTCHA ci-dessous et cliquez sur « Continuer ».
       title: Vérification de sécurité
     confirmations:
       awaiting_review: Votre adresse de courriel est confirmée ! L'équipe de %{domain} est en train d'examiner votre inscription. Vous recevrez un courriel si votre compte est approuvé !
@@ -1652,14 +1660,14 @@ fr:
       proceed_to_login_html: Vous pouvez désormais %{login_link}.
       redirect_to_app_html: Vous auriez dû être redirigé vers l’application <strong>%{app_name}</strong>. Si cela ne s’est pas produit, essayez de %{clicking_this_link} ou de revenir manuellement à l’application.
       registration_complete: Votre inscription sur %{domain} est désormais terminée !
-      welcome_title: Bienvenue, %{name} !
+      welcome_title: Bienvenue, %{name} !
       wrong_email_hint: Si cette adresse de courriel est incorrecte, vous pouvez la modifier dans vos paramètres de compte.
     delete_account: Supprimer le compte
     delete_account_html: Si vous désirez supprimer votre compte, vous pouvez <a href="%{path}">cliquer ici</a>. Il vous sera demandé de confirmer cette action.
     description:
-      prefix_invited_by_user: "@%{name} vous invite à rejoindre ce serveur Mastodon !"
+      prefix_invited_by_user: "@%{name} vous invite à rejoindre ce serveur Mastodon !"
       prefix_sign_up: Inscrivez-vous aujourd’hui sur Mastodon !
-      suffix: Avec un compte, vous pourrez suivre des gens, publier des statuts et échanger des messages avec les utilisateur·rice·s de n'importe quel serveur Mastodon et bien plus !
+      suffix: Avec un compte, vous pourrez suivre des gens, publier des statuts et échanger des messages avec les utilisateur·rice·s de n'importe quel serveur Mastodon et bien plus !
     didnt_get_confirmation: Vous n'avez pas reçu de lien de confirmation ?
     dont_have_your_security_key: Vous n'avez pas votre clé de sécurité?
     forgot_password: Mot de passe oublié ?
@@ -1705,8 +1713,8 @@ fr:
       new_confirmation_instructions_sent: Vous allez recevoir un nouveau courriel avec le lien de confirmation dans quelques minutes !
       title: Vérifiez votre boîte de réception
       title_wait: Surveillez votre boîte de réception
-      wrong_email: Mauvaise adresse courriel ?
-      wrong_email_below_hint_html: Pas de panique ! Vous pouvez corriger votre adresse courriel ci-dessous.
+      wrong_email: Mauvaise adresse courriel ?
+      wrong_email_below_hint_html: Pas de panique ! Vous pouvez corriger votre adresse courriel ci-dessous.
     sign_in:
       preamble_html: Connectez-vous avec vos identifiants sur <strong>%{domain}</strong>. Si votre compte est hébergé sur un autre serveur, vous ne pourrez pas vous connecter ici.
       title: Se connecter à %{domain}
@@ -1846,10 +1854,10 @@ fr:
         other: Interagissez avec ces messages pour en découvrir plus.
       subject:
         plural: Nouveaux messages de %{name}
-        singular: 'Nouveau message : « %{excerpt} »'
+        singular: 'Nouveau message : « %{excerpt} »'
       title:
         plural: Nouveaux messages de %{name}
-        singular: 'Nouveau message : « %{excerpt} »'
+        singular: 'Nouveau message : « %{excerpt} »'
   email_subscriptions:
     active: Actif
     confirmations:
@@ -1977,7 +1985,7 @@ fr:
       empty: Fichier CSV vide
       incompatible_type: Incompatible avec le type d’import sélectionné
       invalid_csv_file: 'Fichier CSV non valide. Erreur : %{error}'
-      invalid_json_file: 'Fichier JSON non valide. Erreur : %{error}'
+      invalid_json_file: 'Fichier JSON non valide. Erreur : %{error}'
       no_data: Ce fichier ne contient aucune donnée correspondant au type d'import sélectionné
       over_rows_processing_limit:
         one: contient plus de %{count} ligne
@@ -2114,7 +2122,7 @@ fr:
     validations:
       images_and_video: Impossible de joindre une vidéo à un message contenant déjà des images
       not_found: Média %{ids} introuvable ou déjà attaché à un autre message
-      not_ready: Impossible de joindre les fichiers en cours de traitement. Réessayez dans un instant !
+      not_ready: Impossible de joindre les fichiers en cours de traitement. Réessayez dans un instant !
       too_many: Impossible de joindre plus de 4 fichiers
   migrations:
     acct: A déménagé vers
@@ -2185,7 +2193,7 @@ fr:
       sign_up:
         subject: "%{name} s'est inscrit·e"
     favourite:
-      body: "%{name} a ajouté votre message à ses favoris :"
+      body: "%{name} a ajouté votre message à ses favoris :"
       subject: "%{name} a ajouté votre message à ses favoris"
       title: Nouveau favori
     follow:
@@ -2213,7 +2221,7 @@ fr:
     quoted_update:
       subject: "%{name} a modifié un message que vous avez cité"
     reblog:
-      body: 'Votre message été partagé par %{name} :'
+      body: 'Votre message été partagé par %{name} :'
       subject: "%{name} a partagé votre message"
       title: Nouveau partage
     severed_relationships:
@@ -2240,7 +2248,7 @@ fr:
   otp_authentication:
     code_hint: Entrez le code généré par votre application d'authentification pour confirmer
     delete: Supprimer
-    delete_confirmation: Voulez-vous vraiment supprimer votre application d'authentification de vos méthodes d'authentification à deux facteurs ?
+    delete_confirmation: Voulez-vous vraiment supprimer votre application d'authentification de vos méthodes d'authentification à deux facteurs ?
     description_html: Si vous activez <strong>l’authentification à deux facteurs</strong> en utilisant une application d'authentification, votre connexion vous imposera d'être en possession de votre téléphone, ce qui génèrera des jetons que vous devrez saisir.
     enable: Activer
     instructions_html: "<strong>Scannez ce code QR dans Google Authenticator ou une application TOTP similaire sur votre téléphone</strong>. À partir de maintenant, cette application générera des jetons que vous devrez entrer lorsque vous vous connecterez."
@@ -2279,10 +2287,10 @@ fr:
     privacy: Confidentialité
     privacy_hint_html: Contrôler ce que vous souhaitez divulguer. Les utilisateur·rice·s découvrent des profils intéressants en parcourant ceux suivis par d’autres personnes et des applications sympas en voyant celles utilisées pour publier des messages, mais vous préférez peut-être ne pas dévoiler ces informations.
     reach: Portée
-    reach_hint_html: Contrôler si vous souhaitez être découvert et suivi par de nouvelles personnes. Voulez-vous que vos messages puissent apparaître dans les tendances ? Voulez-vous que d’autres personnes vous voient dans leurs recommandations de suivi ? Souhaitez-vous approuver automatiquement tous les nouveaux abonnés ou avoir un contrôle granulaire sur chacun d’entre eux ?
+    reach_hint_html: Contrôler si vous souhaitez être découvert et suivi par de nouvelles personnes. Voulez-vous que vos messages puissent apparaître dans les tendances ? Voulez-vous que d’autres personnes vous voient dans leurs recommandations de suivi ? Souhaitez-vous approuver automatiquement tous les nouveaux abonnés ou avoir un contrôle granulaire sur chacun d’entre eux ?
     relays_hint_html: Vous pouvez également autoriser l'utilisation de relais préconfigurés qui distribuent vos messages publics à une plus large audience à travers le Fédivers.
     search: Recherche
-    search_hint_html: Contrôlez la façon dont vous voulez être retrouvé. Voulez-vous que les gens vous trouvent selon ce que vous avez publié publiquement ? Voulez-vous que des personnes extérieures à Mastodon trouvent votre profil en faisant des recherches sur le web ? N’oubliez pas que l’exclusion totale de tous les moteurs de recherche ne peut être garantie pour les informations publiques.
+    search_hint_html: Contrôlez la façon dont vous voulez être retrouvé. Voulez-vous que les gens vous trouvent selon ce que vous avez publié publiquement ? Voulez-vous que des personnes extérieures à Mastodon trouvent votre profil en faisant des recherches sur le web ? N’oubliez pas que l’exclusion totale de tous les moteurs de recherche ne peut être garantie pour les informations publiques.
     title: Vie privée et visibilité
     view_relays: Gérer vos relais
   privacy_policy:
@@ -2326,7 +2334,7 @@ fr:
     errors:
       invalid_rules: ne fait pas référence à des règles valides
   rss:
-    content_warning: 'Avertissement au public :'
+    content_warning: 'Avertissement au public :'
     descriptions:
       account: Messages publics de @%{acct}
       tag: 'Messages publics marqués #%{hashtag}'
@@ -2600,7 +2608,7 @@ fr:
     sign_in_token:
       change_password: changer votre mot de passe
       details: 'Voici les détails de la tentative :'
-      explanation: 'Nous avons détecté une tentative de connexion à votre compte après une longue période d''inactivité. Si vous en êtes à l''origine, veuillez entrer le code ci-dessous sur la page de connexion :'
+      explanation: 'Nous avons détecté une tentative de connexion à votre compte après une longue période d''inactivité. Si vous en êtes à l''origine, veuillez entrer le code ci-dessous sur la page de connexion :'
       further_actions: 'S’il ne s’agit pas de vous, veuillez changer votre mot de passe et activer l’authentification à deux facteurs sur votre compte. Vous pouvez le faire ici :'
       further_actions_html: Si ce n’était pas vous, nous vous recommandons de %{action} immédiatement et d’activer l’authentification à deux facteurs afin de garder votre compte sécurisé.
       subject: Veuillez confirmer la tentative de connexion
@@ -2705,10 +2713,10 @@ fr:
     seamless_external_login: Vous êtes connectés via un service externe, donc les paramètres de mot de passe et de courriel ne sont pas disponibles.
     signed_in_as: 'Connecté·e en tant que :'
   verification:
-    extra_instructions_html: <strong>Astuce :</strong> Le lien sur votre site Web peut être invisible. La partie importante est <code>rel="me"</code> qui évite que soient pris en compte d’autres liens provenant de contenu générés par des utilisateurs tiers. Vous pouvez même utiliser une balise <code>link</code> dans l’en-tête de la page au lieu de <code>a</code>, mais le HTML doit être accessible sans avoir besoin d’exécuter du JavaScript.
+    extra_instructions_html: <strong>Astuce :</strong> Le lien sur votre site Web peut être invisible. La partie importante est <code>rel="me"</code> qui évite que soient pris en compte d’autres liens provenant de contenu générés par des utilisateurs tiers. Vous pouvez même utiliser une balise <code>link</code> dans l’en-tête de la page au lieu de <code>a</code>, mais le HTML doit être accessible sans avoir besoin d’exécuter du JavaScript.
     here_is_how: Comment faire ?
     hint_html: "<strong>La vérification de son profil sur Mastodon est accessible à tous.</strong> Elle s’appuie sur des standards ouverts du Web, gratuits aujourd’hui et pour toujours. Tout ce dont vous avez besoin, c’est d’un site Web personnel qui vous est associé. Lorsque vous ajoutez un lien depuis votre profil, nous vérifierons que le site Web renvoie à son tour à votre profil Mastodon et montrerons un indicateur visuel à côté du lien si c’est le cas."
-    instructions_html: Copiez et collez le code ci-dessous dans le code HTML de votre site Web. Ajoutez ensuite l’adresse de votre site dans l’un des champs supplémentaires de votre profil à partir de l‘onglet « Modifier le profil » et enregistrez les modifications.
+    instructions_html: Copiez et collez le code ci-dessous dans le code HTML de votre site Web. Ajoutez ensuite l’adresse de votre site dans l’un des champs supplémentaires de votre profil à partir de l‘onglet « Modifier le profil » et enregistrez les modifications.
     verification: Vérification
     verified_links: Vos liens vérifiés
     website_verification: Vérification du site Web
@@ -2730,5 +2738,5 @@ fr:
     not_supported: Ce navigateur ne prend pas en charge les clés de sécurité
     registered_on: Inscrit le %{date}
   wrapstodon:
-    description: Voir comment %{name} a utilisé Mastodon cette année !
+    description: Voir comment %{name} a utilisé Mastodon cette année !
     title: Wrapstodon %{year} pour %{name}
