@@ -10,6 +10,7 @@ import {
   GlobeIcon,
   CompassIcon,
   MagnifyingGlassIcon,
+  UserPlusIcon,
 } from '@phosphor-icons/react';
 
 import { Callout } from '@/mastodon/components/callout/redesign';
@@ -36,6 +37,7 @@ import {
   useCustomFeeds,
   useAntennas,
   useFollowedHashtags,
+  useFollowRequestsCount,
   usePublicFeedsLink,
 } from './hooks';
 import { ListSection } from './list_section';
@@ -101,6 +103,7 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
 
   const isManager = canManageReports(permissions);
   const isAdmin = canViewAdminDashboard(permissions);
+  const followRequestsCount = useFollowRequestsCount({ fetch: signedIn });
 
   const { customFeeds: favouritedCustomFeeds } = useCustomFeeds('favourited');
   const { customFeeds: notFavouritedCustomFeeds } =
@@ -163,6 +166,18 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
                 defaultMessage='Saved Posts'
               />
             </NavigationLink>
+            {followRequestsCount > 0 && (
+              <NavigationLink
+                to='/follow_requests'
+                icon={UserPlusIcon}
+                badgeCount={followRequestsCount}
+              >
+                <FormattedMessage
+                  id='navigation_bar.follow_requests'
+                  defaultMessage='Follow Requests'
+                />
+              </NavigationLink>
+            )}
 
             {enableDtlMenu && (
               <NavigationLink to={`/tags/${dtlTag}`} icon={GlobeIcon}>
