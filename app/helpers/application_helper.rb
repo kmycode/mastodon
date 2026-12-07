@@ -129,6 +129,21 @@ module ApplicationHelper
     )
   end
 
+  def phosphor_icon(icon, attributes = {})
+    whitespace = attributes.delete(:whitespace) { true }
+    safe_join(
+      [
+        inline_svg_tag(
+          "regular/#{icon}.svg",
+          attributes.reverse_merge(aria_hidden: true).merge(
+            class: ['icon', "phosphor-#{icon}"].concat(attributes[:class].to_s.split)
+          )
+        ),
+        whitespace ? ' ' : '',
+      ]
+    )
+  end
+
   def emptyphaunt
     inline_svg_tag 'elephant_ui.svg'
   end
@@ -159,13 +174,16 @@ module ApplicationHelper
     tag.meta(content: content, property: property)
   end
 
-  def html_attributes
+  def html_attributes(theme: nil)
+    theme ||= current_theme
+
     base = {
       lang: I18n.locale,
       class: html_classes,
       'data-contrast': contrast.parameterize,
       'data-color-scheme': page_color_scheme.parameterize,
-    }
+      'data-theme-color': page_theme_color(theme)&.parameterize,
+    }.compact
 
     base[:'data-system-theme'] = 'true' if page_color_scheme == 'auto'
 
