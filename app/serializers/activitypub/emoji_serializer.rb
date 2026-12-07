@@ -3,7 +3,7 @@
 class ActivityPub::EmojiSerializer < ActivityPub::Serializer
   include RoutingHelper
 
-  context_extensions :emoji, :license, :keywords, :misskey_license
+  context_extensions :emoji, :license, :keywords, :misskey_license, :is_sensitive
 
   attributes :id, :type, :name, :keywords, :is_sensitive, :updated
 

@@ -399,7 +399,7 @@ fi:
       back_to_account: Takaisin tilisivulle
       back_to_report: Takaisin raporttisivulle
       batch:
-        add_to_report: Lisää raporttiin nro %{id}
+        add_to_report: Lisää raporttiin nro %{id}
         remove_from_report: Poista raportista
         report: Raportoi
       collection_title: Kokoelma, koonnut %{name}
@@ -438,7 +438,7 @@ fi:
       not_permitted: Sinulla ei ole oikeutta suorittaa tätä toimintoa
       overwrite: Korvaa
       shortcode: Lyhytkoodi
-      shortcode_hint: Vähintään 2 merkkiä; vain kirjaimia, numeroita ja alaviivoja
+      shortcode_hint: Vähintään 2 merkkiä; vain kirjaimia, numeroita ja alaviivoja
       title: Mukautetut emojit
       uncategorized: Luokittelematon
       unlist: Poista listasta
@@ -459,8 +459,8 @@ fi:
         one: "<strong>%{count}</strong> odottava raportti"
         other: "<strong>%{count}</strong> odottavaa raporttia"
       pending_server_checks_html:
-        one: Palvelimella on <strong>%{count}</strong> odottava ongelma. Siirry <a href="%{url}">Palvelimen kunto -⁠sivulle</a>, jos haluat lisätietoja.
-        other: Palvelimella on <strong>%{count}</strong> odottavaa ongelmaa. Siirry <a href="%{url}">Palvelimen kunto -⁠sivulle</a>, jos haluat lisätietoja.
+        one: Palvelimella on <strong>%{count}</strong> odottava ongelma. Siirry <a href="%{url}">Palvelimen kunto -⁠sivulle</a>, jos haluat lisätietoja.
+        other: Palvelimella on <strong>%{count}</strong> odottavaa ongelmaa. Siirry <a href="%{url}">Palvelimen kunto -⁠sivulle</a>, jos haluat lisätietoja.
       pending_tags_html:
         one: "<strong>%{count}</strong> odottava aihetunniste"
         other: "<strong>%{count}</strong> odottavaa aihetunnistetta"
@@ -781,12 +781,12 @@ fi:
       created_msg: Uusi IP-sääntö lisättiin onnistuneesti
       delete: Poista
       expires_in:
-        '1209600': 2 viikkoa
-        '15778476': 6 kuukautta
-        '2629746': 1 kuukausi
-        '31556952': 1 vuosi
-        '86400': 1 päivä
-        '94670856': 3 vuotta
+        '1209600': 2 viikkoa
+        '15778476': 6 kuukautta
+        '2629746': 1 kuukausi
+        '31556952': 1 vuosi
+        '86400': 1 päivä
+        '94670856': 3 vuotta
       format_error: Käytä kokonaista IP-osoitetta tai CIDR-lohkoa.
       new:
         title: Luo uusi IP-⁠sääntö
@@ -920,7 +920,7 @@ fi:
         placeholder: Kuvaile tehtyjä toimia tai lisää muita käyttäjään liittyviä merkintöjä…
         title: Muistiinpanot
       notes_description_html: Tarkastele ja jätä muistiinpanoja muille moderaattoreille ja itsellesi tulevaisuuteen
-      processed_msg: Raportin nro %{id} käsittely onnistui
+      processed_msg: Raportin nro %{id} käsittely onnistui
       quick_actions_description_html: 'Suorita pikatoiminto tai vieritä alas nähdäksesi raportoitu sisältö:'
       remote_user_placeholder: etäkäyttäjä palvelimelta %{instance}
       reopen: Avaa raportti uudelleen
@@ -952,7 +952,7 @@ fi:
           sensitive_html: pakottaa kaikki tämän käyttäjän mediatiedostot arkaluonteisiksi
           silence_html: rajoitaa merkittävästi käyttäjän <strong>@%{acct}</strong> tavoitettavuutta tekemällä profiilista ja sen sisällöstä näkyviä vain niille, jotka jo seuraavat tiliä tai etsivät sen manuaalisesti
           suspend_html: jäädyttää tilin <strong>@%{acct}</strong>, jolloin käyttäjän profiili ja sisältö ei ole käytettävissä ja hänen kanssaan on mahdotonta olla vuorovaikutuksessa
-        close_report: merkitsee raportin nro %{id} ratkaistuksi
+        close_report: merkitsee raportin nro %{id} ratkaistuksi
         close_reports_html: merkitsee <strong>kaikki</strong> käyttäjään <strong>@%{acct}</strong> kohdistuvat raportit ratkaistuiksi
         delete_data_html: poistaa käyttäjän <strong>@%{acct}</strong> profiilin ja sen sisällön 30 päivän kuluttua, ellei jäädytystä sillä välin kumota
         preview_preamble_html: "<strong>@%{acct}</strong> saa varoituksen, jonka sisältö on seuraava:"
@@ -1224,7 +1224,7 @@ fi:
       back_to_account: Takaisin tilisivulle
       back_to_report: Takaisin raporttisivulle
       batch:
-        add_to_report: Lisää raporttiin nro %{id}
+        add_to_report: Lisää raporttiin nro %{id}
         remove_from_report: Poista raportista
         report: Raportoi
       contents: Sisältö
@@ -1338,8 +1338,8 @@ fi:
           other: Jakanut %{count} käyttäjää viimeisen viikon aikana
         title: Suositut linkit
         usage_comparison:
-          one: Jaettu tänään %{count} kerran verrattuna eilisen %{yesterday} kertaan
-          other: Jaettu tänään %{count} kertaa verrattuna eilisen %{yesterday} kertaan
+          one: Jaettu tänään %{count} kerran verrattuna eilisen %{yesterday} kertaan
+          other: Jaettu tänään %{count} kertaa verrattuna eilisen %{yesterday} kertaan
       not_allowed_to_trend: Ei saa trendata
       only_allowed: Vain sallittu
       pending_review: Odottaa tarkastusta
@@ -1385,8 +1385,8 @@ fi:
         trending_rank: Suosittu, sijalla %{rank}
         usable: Voi käyttää
         usage_comparison:
-          one: Käytetty tänään %{count} kerran verrattuna eilisen %{yesterday} kertaan
-          other: Käytetty tänään %{count} kertaa verrattuna eilisen %{yesterday} kertaan
+          one: Käytetty tänään %{count} kerran verrattuna eilisen %{yesterday} kertaan
+          other: Käytetty tänään %{count} kertaa verrattuna eilisen %{yesterday} kertaan
         used_by_over_week:
           one: Käyttänyt yksi käyttäjä viimeisen viikon aikana
           other: Käyttänyt %{count} käyttäjää viimeisen viikon aikana
@@ -1450,11 +1450,11 @@ fi:
       body: Tällä hetkellä käytössä olevaa Mastodon-versiota ei enää tueta. Suosittelemme, että päivität mahdollisimman pian!
       subject: Palvelimella %{instance} käytössä olevaa Mastodon-haaraa %{branch} ei enää tueta!
     end_of_support_three_months_warning:
-      body: Tällä hetkellä palvelimellasi käytössä olevan Mastodon-version tuki päättyy 3 kuukauden kuluttua. Saatat haluta päivittää uudempaan haaraan etukäteen.
-      subject: Palvelimella %{instance} käytössä olevan haaran %{branch} tuki päättyy 3 kuukauden kuluttua.
+      body: Tällä hetkellä palvelimellasi käytössä olevan Mastodon-version tuki päättyy 3 kuukauden kuluttua. Saatat haluta päivittää uudempaan haaraan etukäteen.
+      subject: Palvelimella %{instance} käytössä olevan haaran %{branch} tuki päättyy 3 kuukauden kuluttua.
     end_of_support_two_weeks_warning:
-      body: Tällä hetkellä palvelimellasi käytössä olevan Mastodon-version tuki päättyy 2 viikon kuluttua. Suosittelemme päivittämään uudempaan haaraan etukäteen.
-      subject: Palvelimella %{instance} käytössä olevan haaran %{branch} tuki päättyy 2 viikon kuluttua.
+      body: Tällä hetkellä palvelimellasi käytössä olevan Mastodon-version tuki päättyy 2 viikon kuluttua. Suosittelemme päivittämään uudempaan haaraan etukäteen.
+      subject: Palvelimella %{instance} käytössä olevan haaran %{branch} tuki päättyy 2 viikon kuluttua.
     new_appeal:
       actions:
         delete_statuses: poistaa hänen julkaisunsa
@@ -1478,7 +1478,7 @@ fi:
     new_report:
       body: "%{reporter} on raportoinut kohteen %{target}"
       body_remote: Joku palvelimelta %{domain} raportoi kohteen %{target}
-      subject: Uusi raportti palvelimelta %{instance} (nro %{id})
+      subject: Uusi raportti palvelimelta %{instance} (nro %{id})
     new_software_updates:
       body: Uusia Mastodon-versioita on julkaistu, joten saatat haluta päivittää!
       subject: Palvelimelle %{instance} ovat saatavilla uusia Mastodon-versioita!
@@ -1692,7 +1692,7 @@ fi:
       description_html: Nämä ovat tiliisi kohdistuvia toimia sekä varoituksia, jotka palvelimen %{instance} ylläpito on lähettänyt sinulle.
       recipient: Osoitettu käyttäjälle
       reject_appeal: Hylkää valitus
-      status: Julkaisu nro %{id}
+      status: Julkaisu nro %{id}
       status_removed: Julkaisu on jo poistettu järjestelmästä
       title: "%{action} alkaen %{date}"
       title_actions:
@@ -1863,8 +1863,8 @@ fi:
       invalid_json_file: 'Epäkelpo JSON-tiedosto. Virhe: %{error}'
       no_data: Tämä tiedosto ei sisällä dataa, joka vastaa annettua tuontityyppiä
       over_rows_processing_limit:
-        one: sisältää yli %{count} rivin
-        other: sisältää yli %{count} riviä
+        one: sisältää yli %{count} rivin
+        other: sisältää yli %{count} riviä
       status_not_found_warning: Jotkin suodattimesi piilottavat tietyt julkaisut, joita tämä palvelin ei tunne. Näitä julkaisuja ei suodateta automaattisesti, jos palvelin löytää ne myöhemmin.
       too_large: Tiedosto on liian suuri
     failures: Virheet
@@ -1877,48 +1877,48 @@ fi:
       overwrite_long: Korvaa nykyiset tietueet uusilla
     overwrite_preambles:
       blocking_html:
-        one: Olet aikeissa <strong>korvata estoluettelosi</strong> kaikkiaan <strong>%{count} tilillä</strong> tiedostosta <strong>%{filename}</strong>.
-        other: Olet aikeissa <strong>korvata estoluettelosi</strong> kaikkiaan <strong>%{count} tilillä</strong> tiedostosta <strong>%{filename}</strong>.
+        one: Olet aikeissa <strong>korvata estoluettelosi</strong> kaikkiaan <strong>%{count} tilillä</strong> tiedostosta <strong>%{filename}</strong>.
+        other: Olet aikeissa <strong>korvata estoluettelosi</strong> kaikkiaan <strong>%{count} tilillä</strong> tiedostosta <strong>%{filename}</strong>.
       bookmarks_html:
-        one: Olet aikeissa <strong>korvata kirjanmerkkisi</strong> kaikkiaan <strong>%{count} julkaisulla</strong> tiedostosta <strong>%{filename}</strong>.
-        other: Olet aikeissa <strong>korvata kirjanmerkkisi</strong> kaikkiaan <strong>%{count} julkaisulla</strong> tiedostosta <strong>%{filename}</strong>.
+        one: Olet aikeissa <strong>korvata kirjanmerkkisi</strong> kaikkiaan <strong>%{count} julkaisulla</strong> tiedostosta <strong>%{filename}</strong>.
+        other: Olet aikeissa <strong>korvata kirjanmerkkisi</strong> kaikkiaan <strong>%{count} julkaisulla</strong> tiedostosta <strong>%{filename}</strong>.
       custom_filters_html:
-        one: Olet aikeissa <strong>korvata suodattimesi</strong> tiedoston <strong>%{filename}</strong> sisällöllä. Uusiin suodattimiin lisätään kaikkiaan <strong>%{count} suodatin</strong>.
-        other: Olet aikeissa <strong>korvata suodattimesi</strong> tiedoston <strong>%{filename}</strong> sisällöllä. Uusiin suodattimiin lisätään kaikkiaan <strong>%{count} suodatinta</strong>.
+        one: Olet aikeissa <strong>korvata suodattimesi</strong> tiedoston <strong>%{filename}</strong> sisällöllä. Uusiin suodattimiin lisätään kaikkiaan <strong>%{count} suodatin</strong>.
+        other: Olet aikeissa <strong>korvata suodattimesi</strong> tiedoston <strong>%{filename}</strong> sisällöllä. Uusiin suodattimiin lisätään kaikkiaan <strong>%{count} suodatinta</strong>.
       domain_blocking_html:
-        one: Olet aikeissa <strong>korvata verkkotunnusten estoluettelosi</strong> kaikkiaan <strong>%{count} verkkotunnuksella</strong> tiedostosta <strong>%{filename}</strong>.
-        other: Olet aikeissa <strong>korvata verkkotunnusten estoluettelosi</strong> kaikkiaan <strong>%{count} verkkotunnuksella</strong> tiedostosta <strong>%{filename}</strong>.
+        one: Olet aikeissa <strong>korvata verkkotunnusten estoluettelosi</strong> kaikkiaan <strong>%{count} verkkotunnuksella</strong> tiedostosta <strong>%{filename}</strong>.
+        other: Olet aikeissa <strong>korvata verkkotunnusten estoluettelosi</strong> kaikkiaan <strong>%{count} verkkotunnuksella</strong> tiedostosta <strong>%{filename}</strong>.
       following_html:
-        one: Olet aikeissa <strong>seurata</strong> kaikkiaan <strong>%{count} tiliä</strong> tiedostosta <strong>%{filename}</strong> ja <strong>lopettaa kaikkien muiden seuraamisen</strong>.
-        other: Olet aikeissa <strong>seurata</strong> kaikkiaan <strong>%{count} tiliä</strong> tiedostosta <strong>%{filename}</strong> ja <strong>lopettaa kaikkien muiden seuraamisen</strong>.
+        one: Olet aikeissa <strong>seurata</strong> kaikkiaan <strong>%{count} tiliä</strong> tiedostosta <strong>%{filename}</strong> ja <strong>lopettaa kaikkien muiden seuraamisen</strong>.
+        other: Olet aikeissa <strong>seurata</strong> kaikkiaan <strong>%{count} tiliä</strong> tiedostosta <strong>%{filename}</strong> ja <strong>lopettaa kaikkien muiden seuraamisen</strong>.
       lists_html:
-        one: Olet aikeissa <strong>korvata listojasi</strong> tiedoston <strong>%{filename}</strong> sisällöllä. Uusiin listoihin lisätään kaikkiaan <strong>%{count} tili</strong>.
-        other: Olet aikeissa <strong>korvata listojasi</strong> tiedoston <strong>%{filename}</strong> sisällöllä. Uusiin listoihin lisätään kaikkiaan <strong>%{count} tiliä</strong>.
+        one: Olet aikeissa <strong>korvata listojasi</strong> tiedoston <strong>%{filename}</strong> sisällöllä. Uusiin listoihin lisätään kaikkiaan <strong>%{count} tili</strong>.
+        other: Olet aikeissa <strong>korvata listojasi</strong> tiedoston <strong>%{filename}</strong> sisällöllä. Uusiin listoihin lisätään kaikkiaan <strong>%{count} tiliä</strong>.
       muting_html:
-        one: Olet aikeissa <strong>korvata mykistettyjen tilien luettelosi</strong> kaikkiaan <strong>%{count} tilillä</strong> tiedostosta <strong>%{filename}</strong>.
-        other: Olet aikeissa <strong>korvata mykistettyjen tilien luettelosi</strong> kaikkiaan <strong>%{count} tilillä</strong> tiedostosta <strong>%{filename}</strong>.
+        one: Olet aikeissa <strong>korvata mykistettyjen tilien luettelosi</strong> kaikkiaan <strong>%{count} tilillä</strong> tiedostosta <strong>%{filename}</strong>.
+        other: Olet aikeissa <strong>korvata mykistettyjen tilien luettelosi</strong> kaikkiaan <strong>%{count} tilillä</strong> tiedostosta <strong>%{filename}</strong>.
     preambles:
       blocking_html:
-        one: Olet aikeissa <strong>estää</strong> kaikkiaan <strong>%{count} tilin</strong> tiedostosta <strong>%{filename}</strong>.
-        other: Olet aikeissa <strong>estää</strong> kaikkiaan <strong>%{count} tiliä</strong> tiedostosta <strong>%{filename}</strong>.
+        one: Olet aikeissa <strong>estää</strong> kaikkiaan <strong>%{count} tilin</strong> tiedostosta <strong>%{filename}</strong>.
+        other: Olet aikeissa <strong>estää</strong> kaikkiaan <strong>%{count} tiliä</strong> tiedostosta <strong>%{filename}</strong>.
       bookmarks_html:
-        one: Olet aikeissa lisätä kaikkiaan <strong>%{count} julkaisun</strong> tiedostosta <strong>%{filename}</strong><strong>kirjanmerkkeihisi</strong>.
-        other: Olet aikeissa lisätä kaikkiaan <strong>%{count} julkaisua</strong> tiedostosta <strong>%{filename}</strong><strong>kirjanmerkkeihisi</strong>.
+        one: Olet aikeissa lisätä kaikkiaan <strong>%{count} julkaisun</strong> tiedostosta <strong>%{filename}</strong><strong>kirjanmerkkeihisi</strong>.
+        other: Olet aikeissa lisätä kaikkiaan <strong>%{count} julkaisua</strong> tiedostosta <strong>%{filename}</strong><strong>kirjanmerkkeihisi</strong>.
       custom_filters_html:
-        one: Olet aikeissa lisätä kaikkiaan <strong>%{count} suodattimen</strong> tiedostosta <strong>%{filename}</strong> <strong>suodattimiisi</strong>.
-        other: Olet aikeissa lisätä kaikkiaan <strong>%{count} suodatinta</strong> tiedostosta <strong>%{filename}</strong> <strong>suodattimiisi</strong>.
+        one: Olet aikeissa lisätä kaikkiaan <strong>%{count} suodattimen</strong> tiedostosta <strong>%{filename}</strong> <strong>suodattimiisi</strong>.
+        other: Olet aikeissa lisätä kaikkiaan <strong>%{count} suodatinta</strong> tiedostosta <strong>%{filename}</strong> <strong>suodattimiisi</strong>.
       domain_blocking_html:
-        one: Olet aikeissa <strong>estää</strong> kaikkiaan <strong>%{count} verkkotunnuksen</strong> tiedostosta <strong>%{filename}</strong>.
-        other: Olet aikeissa <strong>estää</strong> kaikkiaan <strong>%{count} verkkotunnusta</strong> tiedostosta <strong>%{filename}</strong>.
+        one: Olet aikeissa <strong>estää</strong> kaikkiaan <strong>%{count} verkkotunnuksen</strong> tiedostosta <strong>%{filename}</strong>.
+        other: Olet aikeissa <strong>estää</strong> kaikkiaan <strong>%{count} verkkotunnusta</strong> tiedostosta <strong>%{filename}</strong>.
       following_html:
-        one: Olet aikeissa <strong>seurata</strong> kaikkiaan <strong>%{count} tiliä</strong> tiedostosta <strong>%{filename}</strong>.
-        other: Olet aikeissa <strong>seurata</strong> kaikkiaan <strong>%{count} tiliä</strong> tiedostosta <strong>%{filename}</strong>.
+        one: Olet aikeissa <strong>seurata</strong> kaikkiaan <strong>%{count} tiliä</strong> tiedostosta <strong>%{filename}</strong>.
+        other: Olet aikeissa <strong>seurata</strong> kaikkiaan <strong>%{count} tiliä</strong> tiedostosta <strong>%{filename}</strong>.
       lists_html:
-        one: Olet aikeissa lisätä <strong>listoihisi</strong> kaikkiaan <strong>%{count} tilin</strong> tiedostosta <strong>%{filename}</strong>. Uusia listoja luodaan, jos sopivaa kohdelistaa ei ole olemassa.
-        other: Olet aikeissa lisätä <strong>listoihisi</strong> kaikkiaan <strong>%{count} tiliä</strong> tiedostosta <strong>%{filename}</strong>. Uusia listoja luodaan, jos sopivaa kohdelistaa ei ole olemassa.
+        one: Olet aikeissa lisätä <strong>listoihisi</strong> kaikkiaan <strong>%{count} tilin</strong> tiedostosta <strong>%{filename}</strong>. Uusia listoja luodaan, jos sopivaa kohdelistaa ei ole olemassa.
+        other: Olet aikeissa lisätä <strong>listoihisi</strong> kaikkiaan <strong>%{count} tiliä</strong> tiedostosta <strong>%{filename}</strong>. Uusia listoja luodaan, jos sopivaa kohdelistaa ei ole olemassa.
       muting_html:
-        one: Olet aikeissa <strong>mykistää</strong> kaikkiaan <strong>%{count} tilin</strong> tiedostosta <strong>%{filename}</strong>.
-        other: Olet aikeissa <strong>mykistää</strong> kaikkiaan <strong>%{count} tiliä</strong> tiedostosta <strong>%{filename}</strong>.
+        one: Olet aikeissa <strong>mykistää</strong> kaikkiaan <strong>%{count} tilin</strong> tiedostosta <strong>%{filename}</strong>.
+        other: Olet aikeissa <strong>mykistää</strong> kaikkiaan <strong>%{count} tiliä</strong> tiedostosta <strong>%{filename}</strong>.
     preface: Voit tuoda toiselta palvelimelta viemiäsi tietoja, kuten seuraamiesi tai estämiesi käyttäjien luettelon.
     recent_imports: Viimeksi tuotu
     states:
@@ -2016,8 +2016,8 @@ fi:
     moved_msg: Tilisi ohjaa nyt kohteeseen %{acct} ja seuraajiasi siirretään.
     not_redirecting: Tilisi ei ohjaa tällä hetkellä mihinkään muuhun tiliin.
     on_cooldown:
-      one: Olet siirtänyt tilisi äskettäin. Tämä toiminto tulee saataville uudelleen %{count} päivän kuluttua.
-      other: Olet siirtänyt tilisi äskettäin. Tämä toiminto tulee saataville uudelleen %{count} päivän kuluttua.
+      one: Olet siirtänyt tilisi äskettäin. Tämä toiminto tulee saataville uudelleen %{count} päivän kuluttua.
+      other: Olet siirtänyt tilisi äskettäin. Tämä toiminto tulee saataville uudelleen %{count} päivän kuluttua.
     past_migrations: Edelliset migraatiot
     proceed_with_move: Siirrä seuraajat
     redirected_msg: 'Tilisi uudelleenohjaa nyt kohteeseen: %{acct}.'
@@ -2047,8 +2047,8 @@ fi:
       title_html: "%{name} raportoi käyttäjän %{target}"
     admin_sign_up:
       title_and_others_html:
-        one: "%{name} ja 1 muu rekisteröityivät"
-        other: "%{name} ja %{count} muuta rekisteröityivät"
+        one: "%{name} ja 1 muu rekisteröityivät"
+        other: "%{name} ja %{count} muuta rekisteröityivät"
       title_html: "%{name} rekisteröityi"
     collection_update:
       title_html: "%{name} päivitti kokoelman, jossa olet"
@@ -2113,7 +2113,7 @@ fi:
   number:
     human:
       decimal_units:
-        format: "%n %u"
+        format: "%n %u"
         units:
           billion: mrd.
           million: milj.
@@ -2211,8 +2211,8 @@ fi:
       one: Olet ylittänyt päivittäisen %{count} ajastetun julkaisun rajan
       other: Olet ylittänyt päivittäisen %{count} ajastetun julkaisun rajan
     over_total_limit:
-      one: Olet ylittänyt %{count} ajastetun julkaisun rajan
-      other: Olet ylittänyt %{count} ajastetun julkaisun rajan
+      one: Olet ylittänyt %{count} ajastetun julkaisun rajan
+      other: Olet ylittänyt %{count} ajastetun julkaisun rajan
     too_soon: päivämäärän on oltava tulevaisuudessa
   self_destruct:
     lead_html: Valitettavasti <strong>%{domain}</strong> sulkeutuu pysyvästi. Jos sinulla on siellä tili, et voi jatkaa sen käyttöä mutta voit yhä pyytää varmuuskopiota tiedoistasi.
@@ -2507,7 +2507,7 @@ fi:
         mark_statuses_as_sensitive: Palvelimen %{instance} moderaattorit ovat merkinneet osan julkaisuistasi arkaluonteisiksi. Tämä tarkoittaa sitä, että mediaa täytyy napauttaa ennen kuin sen esikatselu näytetään. Voit merkitä median itse arkaluonteiseksi, kun julkaiset tulevaisuudessa.
         sensitive: Tästä lähtien kaikki lähetetyt mediatiedostot merkitään arkaluonteisiksi ja piilotetaan napsautusvaroituksen taakse.
         silence: Voit edelleen käyttää tiliäsi, mutta vain sinua jo seuraavat käyttäjät näkevät julkaisusi tällä palvelimella ja sinut voidaan sulkea pois eri löydettävyysominaisuuksista. Toiset voivat kuitenkin edelleen seurata sinua manuaalisesti.
-        suspend: Et voi enää käyttää tiliäsi, eivätkä profiilisi ja muut tiedot ole enää käytettävissä. Voit silti kirjautua sisään pyytääksesi tietojesi varmuuskopiota, kunnes tiedot on poistettu kokonaan noin 30 päivän kuluttua. Säilytämme kuitenkin joitain perustietoja, jotka estävät sinua kiertämästä jäädytystä.
+        suspend: Et voi enää käyttää tiliäsi, eivätkä profiilisi ja muut tiedot ole enää käytettävissä. Voit silti kirjautua sisään pyytääksesi tietojesi varmuuskopiota, kunnes tiedot on poistettu kokonaan noin 30 päivän kuluttua. Säilytämme kuitenkin joitain perustietoja, jotka estävät sinua kiertämästä jäädytystä.
       reason: 'Syy:'
       statuses: 'Viitatut julkaisut:'
       subject:
