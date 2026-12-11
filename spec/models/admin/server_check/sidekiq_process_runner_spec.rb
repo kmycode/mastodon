@@ -29,9 +29,8 @@ RSpec.describe Admin::ServerCheck::SidekiqProcessRunner do
         allow(Sidekiq::ProcessSet).to receive(:new).and_return(process_set)
       end
 
-      it { is_expected.to be_pending }
-
-      it 'sets the missing queues as extra data' do
+      it 'is pending and sets the missing queues as extra data' do
+        expect(result).to be_pending
         expect(result.data).to include(missing_queues: %w(scheduler ingress perishable fasp))
       end
     end
