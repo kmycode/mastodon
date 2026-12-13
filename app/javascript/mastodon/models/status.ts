@@ -90,6 +90,7 @@ export interface StatusShape {
   reblogs_count: number;
   replies_count: number;
   status_references_count: number;
+  status_referred_by_count: number;
   emoji_reactions: ApiStatusEmojiReactionRowJSON[];
   visibility: StatusVisibility;
   visibility_ex: StatusVisibility;

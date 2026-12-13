@@ -63,6 +63,10 @@ export const StatusMeta: React.FC<{
   }
 
   const baseStatusLink = statusLink(status);
+  const emojiReactionsCount = status.emoji_reactions.reduce(
+    (a, b) => a + b.count,
+    0,
+  );
 
   return (
     <div className={classes.meta}>
@@ -131,10 +135,8 @@ export const StatusMeta: React.FC<{
               id='status.emoji_reactions_count'
               defaultMessage='{count, plural, one {{counter} like} other {{counter} reactions}}'
               values={{
-                count: status.emoji_reactions.reduce((a, b) => a + b.count, 0),
-                counter: (
-                  <AnimatedNumber value={status.status_references_count} />
-                ),
+                count: emojiReactionsCount,
+                counter: <AnimatedNumber value={emojiReactionsCount} />,
               }}
             />
           </Link>
@@ -145,9 +147,9 @@ export const StatusMeta: React.FC<{
               id='status.status_references_count'
               defaultMessage='{count, plural, one {{counter} like} other {{counter} refs}}'
               values={{
-                count: status.status_references_count,
+                count: status.status_referred_by_count,
                 counter: (
-                  <AnimatedNumber value={status.status_references_count} />
+                  <AnimatedNumber value={status.status_referred_by_count} />
                 ),
               }}
             />

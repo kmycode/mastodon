@@ -204,7 +204,7 @@ export default function userLists(state = initialState, action) {
   case EMOJI_REACTIONS_EXPAND_SUCCESS:
     return appendToEmojiReactionList(state, ['emoji_reactioned_by', action.id], action.accounts, action.next);
   case STATUS_REFERENCES_FETCH_SUCCESS:
-    return state.setIn(['referred_by', action.id], ImmutableList(action.statuses.map(item => item.id)));
+    return state.setIn(['referred_by', action.id, 'items'], ImmutableList(action.statuses.map(item => item.id)));
   case MENTIONED_USERS_FETCH_SUCCESS:
     return normalizeList(state, ['mentioned_users', action.id], action.accounts, action.next);
   case MENTIONED_USERS_EXPAND_SUCCESS:

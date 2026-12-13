@@ -131,6 +131,7 @@ export interface ApiStatusJSON {
   favourites_count: number;
   quotes_count: number;
   status_references_count: number;
+  status_referred_by_count: number;
   emoji_reactions: ApiStatusEmojiReactionRowJSON[];
   edited_at?: string;
   expires_at?: string;

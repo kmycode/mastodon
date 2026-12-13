@@ -1603,6 +1603,7 @@
   "status.show_more_all": "Show more for all",
   "status.show_original": "Show original",
   "status.status_references_count": "{count, plural, one {{counter} like} other {{counter} refs}}",
+  "status.status_references_title": "Post References",
   "status.thread_end": "You’ve reached the end of the conversation.",
   "status.thread_none": "Nothing else has been added to the conversation yet.",
   "status.title": "Post by {name}",

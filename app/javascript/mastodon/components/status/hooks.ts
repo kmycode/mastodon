@@ -481,7 +481,7 @@ export function useStatusIcons(statusId: string) {
     meta: referenceState.meta
       ? intl.formatMessage(referenceState.meta)
       : undefined,
-    counter: status?.status_references_count,
+    counter: status?.status_referred_by_count,
     action: interactionFactory('reference_link'),
     disabled: referenceState.disabled ?? false,
   };
