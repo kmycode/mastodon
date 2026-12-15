@@ -7,7 +7,7 @@ class TagsIndex < Chewy::Index
   # Edit it when original Mastodon changed ElasticSearch config.
   settings index: index_preset(refresh_interval: '30s'), analysis: ChewyConfig.instance.tags
 
-  index_scope ::Tag.listable
+  index_scope ::Tag.listable.indexable
 
   crutch :time_period do
     7.days.ago.to_date..0.days.ago.to_date
