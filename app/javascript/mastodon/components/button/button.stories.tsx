@@ -53,14 +53,14 @@ const meta = {
     },
     leadingIcon: iconArgType,
     trailingIcon: iconArgType,
+    clipPadding: {
+      control: 'boolean',
+    },
     onClick: {
       table: {
         disable: true,
       },
     },
-  },
-  parameters: {
-    redesign: true,
   },
 } satisfies Meta<typeof Button>;
 
