@@ -1723,7 +1723,6 @@ sq:
       your_appeal_pending: Keni parashtruar një apelim
       your_appeal_rejected: Apelimi juaj është hedhur poshtë
   edit_profile:
-    other: Tjetër
     privacy_redesign_body: Zgjedhja për shfaqjen e ndjekjeve dhe ndjekësve tuaj tanimë bëhet drejt e nga profili juaj.
     redesign_body: Përpunimi i profilit tanimë mund të kryhet drejt e nga faqja e profilit.
     redesign_button: Kalo atje
@@ -2326,6 +2325,7 @@ sq:
     edited_at_html: Përpunuar më %{date}
     errors:
       in_reply_not_found: Gjendja të cilës po provoni t’i përgjigjeni s’duket se ekziston.
+      quoted_status_not_allowed: Postimi që po rrekeni të citoni, s’lejon citime.
       quoted_status_not_found: Postimi që po rrekeni të citoni nuk duket se ekziston.
       quoted_user_not_mentioned: S’mund të citohet një përdorues që s’është përmendur në një postim Përmendje Private.
     over_character_limit: u tejkalua kufi shenjash prej %{max}

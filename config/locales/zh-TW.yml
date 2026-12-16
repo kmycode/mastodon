@@ -1814,7 +1814,6 @@ zh-TW:
       your_appeal_pending: 您已遞交申訴
       your_appeal_rejected: 您的申訴已被駁回
   edit_profile:
-    other: 其他
     privacy_redesign_body: 您現在能直接於個人資料檔案頁面中選擇是否顯示您的跟隨中與跟隨者。
     redesign_body: 個人檔案編輯功能現在能自個人檔案頁面直接存取。
     redesign_button: 前往
@@ -2403,6 +2402,7 @@ zh-TW:
     edited_at_html: 編輯於 %{date}
     errors:
       in_reply_not_found: 您嘗試回覆之嘟文似乎不存在。
+      quoted_status_not_allowed: 您嘗試引用之嘟文不允許引用。
       quoted_status_not_found: 您嘗試引用之嘟文似乎不存在。
       quoted_user_not_mentioned: 無法於私訊嘟文中引用無提及之使用者。
     over_character_limit: 已超過 %{max} 字的限制

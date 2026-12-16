@@ -1296,7 +1296,6 @@ bg:
       your_appeal_pending: Подадохте обжалване
       your_appeal_rejected: Вашето обжалване е отхвърлено
   edit_profile:
-    other: Друго
     privacy_redesign_body: Изборът да показвате своите последвани и последователи вече се прави направо от вашия профил.
     redesign_body: Редактирането на профила вече е достъпно направо от страницата на профила.
     redesign_button: Идете там
@@ -2009,7 +2008,7 @@ bg:
       follow_step: Последването на интересни хора е основната цел на Mastodon.
       follow_title: Персонализиране на началния ви инфоканал
       follows_subtitle: Следвайте добре известни акаунти
-      follows_title: Кого да се последва
+      follows_title: Кого да последвате
       follows_view_more: Преглед на още хора за последване
       hashtags_recent_count:
         one: "%{people} лице през последните 2 дни"

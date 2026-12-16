@@ -494,6 +494,7 @@ fa:
       add_new: افزودن مسدودسازی دامین تازه
       confirm_downgrade:
         cancel: لغو
+        confirm: پایین بردن
       confirm_suspension:
         cancel: لغو
         confirm: تعلیق
@@ -630,6 +631,9 @@ fa:
         title: درون‌ریزی انسدادهای دامنه
       no_file: هیچ پرونده‌ای گزیده نشده
     fasp:
+      capabilities:
+        disable: از کار انداختن
+        enable: به کار انداختن
       debug:
         callbacks:
           created_at: ایجاد شده در
@@ -641,6 +645,7 @@ fa:
         active: فعال
         base_url: نشانی پایه
         callback: فراخوان‌های بازگشتی
+        capabilities: قابلیت‌ها
         delete: حذف
         edit: ویرایش ارائه‌دهنده
         finish_registration: تکمیل ثبت‌نام
@@ -770,6 +775,13 @@ fa:
       search: جست‌و‌جو
       title: قوانین آی پی
     moderation_subscriptions:
+      advisory_actions:
+        accept: اجازه
+        limit: خموشاندن
+        reject: تعلیق
+      apply_conditions:
+        always: همیشه
+        never: هرگز
       delete: حذف
       destroyed_msg: اشتراک مدیریتی با موفّقیت حذف شد
       list_actions:
@@ -1587,7 +1599,6 @@ fa:
       your_appeal_pending: شما یک درخواست تجدیدنظر فرستادید
       your_appeal_rejected: درخواست تجدیدنظرتان رد شد
   edit_profile:
-    other: سایر
     redesign_button: آزمودن
     redesign_title: تجربهٔ نماگر جدیدی آمده است
   email_subscription_mailer:

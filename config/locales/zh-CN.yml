@@ -1808,7 +1808,6 @@ zh-CN:
       your_appeal_pending: 你已经提交了一次申诉
       your_appeal_rejected: 你的申诉已被驳回
   edit_profile:
-    other: 其他
     privacy_redesign_body: 现在可以直接在个人资料页设置是否展示你的关注者和你关注的人。
     redesign_body: 个人资料编辑功能现在可以直接在个人资料页面访问。
     redesign_button: 前往
@@ -2397,6 +2396,7 @@ zh-CN:
     edited_at_html: 编辑于 %{date}
     errors:
       in_reply_not_found: 你回复的嘟文似乎不存在
+      quoted_status_not_allowed: 你尝试引用的嘟文不允许引用。
       quoted_status_not_found: 你尝试引用的嘟文似乎不存在。
       quoted_user_not_mentioned: 无法在私下提及嘟文中引用未提及的用户。
     over_character_limit: 超过了 %{max} 字的限制

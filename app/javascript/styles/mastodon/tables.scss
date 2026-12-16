@@ -1,4 +1,5 @@
 @use 'variables' as *;
+@use 'mixins';
 
 .table {
   width: 100%;
@@ -430,7 +431,5 @@ a.table-action-link {
 }
 
 .one-liner {
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  @include mixins.text-ellipsis;
 }

@@ -1906,7 +1906,6 @@ ga:
       your_appeal_pending: Chuir tú achomharc isteach
       your_appeal_rejected: Diúltaíodh do d'achomharc
   edit_profile:
-    other: Eile
     privacy_redesign_body: Déantar an rogha chun do leanúna agus do leanúna a thaispeáint go díreach ó do phróifíl anois.
     redesign_body: Is féidir rochtain a fháil ar eagarthóireacht próifíle go díreach ón leathanach próifíle anois.
     redesign_button: Téigh ann
@@ -2623,6 +2622,7 @@ ga:
     edited_at_html: "%{date} curtha in eagar"
     errors:
       in_reply_not_found: Is cosúil nach ann don phostáil a bhfuil tú ag iarraidh freagra a thabhairt air.
+      quoted_status_not_allowed: Ní cheadaítear an post a bhfuil tú ag iarraidh é a lua a lua.
       quoted_status_not_found: Is cosúil nach bhfuil an post atá tú ag iarraidh a lua ann.
       quoted_user_not_mentioned: Ní féidir úsáideoir nach luaitear a lua i bpost Lua Príobháideach.
     over_character_limit: teorainn carachtar %{max} sáraithe
