@@ -35,6 +35,7 @@ import { useIdentity } from '@/mastodon/identity_context';
 import { domain } from '@/mastodon/initial_state';
 import { useAppDispatch } from '@/mastodon/store';
 
+import { AnnualReportMenuItem } from '../annual_report/nav_item';
 import { useBreakpoint } from '../ui/hooks/useBreakpoint';
 
 import classes from './account_menu_items.module.scss';
@@ -79,6 +80,8 @@ export const AccountMenuItems: React.FC<{
       </MenuItemLink>
 
       <MenuItemDivider />
+
+      <AnnualReportMenuItem />
 
       <MenuItemLink
         to={`${accountBasePath}/collections`}

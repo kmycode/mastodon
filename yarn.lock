@@ -3260,7 +3260,7 @@ __metadata:
     idb: "npm:8.0.4"
     immutable: "npm:4.3.9"
     intl-messageformat: "npm:11.2.15"
-    js-yaml: "npm:5.5.0"
+    js-yaml: "npm:5.5.1"
     lint-staged: "npm:17.7.0"
     lodash: "npm:4.18.1"
     msw: "npm:3.0.9"
@@ -3288,7 +3288,7 @@ __metadata:
     requestidlecallback: "npm:0.3.0"
     rollup-plugin-gzip: "npm:4.2.3"
     rollup-plugin-visualizer: "npm:7.3.0"
-    sass: "npm:1.108.2"
+    sass: "npm:1.109.0"
     scroll-behavior: "npm:0.11.0"
     stacktrace-js: "npm:2.0.2"
     storybook: "npm:10.6.10"
@@ -9790,14 +9790,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"js-yaml@npm:5.5.0, js-yaml@npm:^5.4.1":
-  version: 5.5.0
-  resolution: "js-yaml@npm:5.5.0"
+"js-yaml@npm:5.5.1, js-yaml@npm:^5.4.1":
+  version: 5.5.1
+  resolution: "js-yaml@npm:5.5.1"
   dependencies:
     argparse: "npm:^3.0.3"
   bin:
     js-yaml: bin/js-yaml.mjs
-  checksum: 10c0/311619f44dd788657e9b81d4b5c60ff367441f364045e3796bc604a41f25819852748fb173ae82f2553d53cb609d7fdb79e0a74148892cb2c085eebe91839b53
+  checksum: 10c0/bfbb271056717cbdea2a49a2be9ea3bb427cc92c75848bf7982d64c59982f9355c8dae4b40b32ef475c6ae6f35d7e5383719ac8075d39e48d99e97c2ebc72a84
   languageName: node
   linkType: hard
 
@@ -13028,9 +13028,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sass@npm:1.108.2":
-  version: 1.108.2
-  resolution: "sass@npm:1.108.2"
+"sass@npm:1.109.0":
+  version: 1.109.0
+  resolution: "sass@npm:1.109.0"
   dependencies:
     "@parcel/watcher": "npm:^2.4.1"
     chokidar: "npm:^5.0.0"
@@ -13041,7 +13041,7 @@ __metadata:
       optional: true
   bin:
     sass: sass.js
-  checksum: 10c0/957bc1d19bf06e2f5d9e6df3a6dc287aedc6b24ce5f343eaaba14a56c0fbe6c4fbfb536040a2e6b02076ccf0fc629c9c9947115157318c343ea416ad938012de
+  checksum: 10c0/0f646137f6c0055633e823c2546dac0c7fc8cf0d5010ad60c814b48b94eb46a983c252c56116bec0c3a76a96a5534e95c93e56e49ab0deeda28eee1660c43dd6
   languageName: node
   linkType: hard
 
