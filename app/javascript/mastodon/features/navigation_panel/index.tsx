@@ -1,7 +1,7 @@
 import { defineMessages, FormattedMessage, useIntl } from 'react-intl';
 
 import {
-  RssSimpleIcon,
+  StackIcon,
   BookmarkSimpleIcon,
   PlusIcon,
   InfoIcon,
@@ -11,6 +11,7 @@ import {
   CompassIcon,
   MagnifyingGlassIcon,
   UserPlusIcon,
+  RssSimpleIcon,
 } from '@phosphor-icons/react';
 
 import { Callout } from '@/mastodon/components/callout/redesign';
@@ -216,7 +217,7 @@ const ExpandedNavigationPanel: React.FC<NavigationPanelProps> = ({
                 <NavigationLink
                   key={feed.id}
                   to={`/lists/${feed.id}`}
-                  icon={RssSimpleIcon}
+                  icon={StackIcon}
                 >
                   {feed.title}
                 </NavigationLink>
