@@ -62,7 +62,7 @@ export const StatusMeta: React.FC<{
     applicationDisplay = <span>{application.name}</span>;
   }
 
-  const baseStatusLink = statusLink(status);
+  const baseStatusLink = statusLink(status).pathname;
   const emojiReactionsCount = status.emoji_reactions.reduce(
     (a, b) => a + b.count,
     0,

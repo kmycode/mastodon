@@ -13,7 +13,6 @@
   /collections/(*any)
   /conversations
   /deck/(*any)
-  /directory
   /domain_blocks
   /emoji_reactions
   /explore/(*any)
