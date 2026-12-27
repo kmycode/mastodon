@@ -114,7 +114,7 @@ class Admin::NgRule
   end
 
   def self.extract_test!(custom_ng_words)
-    detect_keyword?('test', custom_ng_words)
+    TextPattern.detect_keyword?('test', custom_ng_words)
   end
 
   private
